@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this framework or experimental data, please cite this project as below."
+title: "Contrast Sensitivity Function (CSF) Evaluation of Vision-Language Models"
+type: software
+authors:
+  - family-names: "Chendake"
+    given-names: "Sonali"
+  - family-names: "T"
+    given-names: "Megha"
+  - family-names: "S"
+    given-names: "Bibi Khuteja"
+  - family-names: "R"
+    given-names: "Prerana"
+date-released: "2026-05-01"
+repository-code: "https://github.com/Sonali-Chendake/Contrast-Sensitivity-Function-CSF-Evaluation-of-Vision-Language-Models"
+keywords:
+  - contrast sensitivity function
+  - vision-language models
+  - psychophysics
+  - QUEST
+  - n-AFC
+  - sinusoidal gratings
+  - representation analysis
+  - Qwen2.5-VL
+  - Qwen3-VL
+license: MIT

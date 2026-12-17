@@ -1,0 +1,46 @@
+# Byte-compiled / Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Environments
+.venv/
+venv/
+env/
+conda_env/
+
+# Jupyter / IPython checkpoints
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# Hugging Face / model weights & caches
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+models/cache/
+huggingface_cache/
+
+# Secrets & tokens
+.env
+*.pem
+*.key
+hf_token*
+
+# Temporary / debug outputs
+logs/
+tmp/
+*.tmp
+results/logs/*.tmp

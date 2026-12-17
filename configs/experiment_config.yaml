@@ -1,0 +1,83 @@
+# Default Experimental Configuration Preserving Original Colab Evaluation Setup
+experiment:
+  name: "csf_vlm_evaluation"
+  seed: 42
+  num_runs: 5
+
+stimulus:
+  image_size: 256
+  mean_luminance: 0.5
+  spatial_frequencies_cpp:
+    - 0.004
+    - 0.008
+    - 0.016
+    - 0.032
+    - 0.064
+    - 0.128
+    - 0.256
+  orientations:
+    - vertical
+    - horizontal
+    - diagonal_45
+    - diagonal_135
+
+quest:
+  # Prior grid in log10 contrast space: 10^-3 = 0.001 to 10^0 = 1.0
+  t_min: -3.0
+  t_max: 0.0
+  num_grid_points: 200
+  t_guess: -0.5
+  t_sd: 0.5
+  # Weibull psychometric function parameters
+  beta: 3.5
+  delta: 0.02
+  # gamma is set automatically to 1 / n_afc unless overridden
+  quantile: 0.75
+  # Likelihood-ratio 95% confidence interval stopping rule
+  min_trials: 20
+  max_trials: 80
+  tolerance: 0.2
+  ci_confidence: 0.95
+
+evaluation:
+  n_afc_options:
+    - 2
+    - 3
+    - 4
+    - 5
+  max_new_tokens: 60
+
+models:
+  qwen2_5_vl_3b:
+    model_id: "Qwen/Qwen2.5-VL-3B-Instruct"
+    dtype: "float16"
+    device_map: "auto"
+    trust_remote_code: false
+    load_in_4bit: false
+  qwen3_vl_2b:
+    model_id: "Qwen/Qwen3-VL-2B-Instruct"
+    dtype: "float16"
+    device_map: "auto"
+    trust_remote_code: false
+    load_in_4bit: false
+  qwen3_vl_4b:
+    model_id: "Qwen/Qwen3-VL-4B-Instruct"
+    dtype: "float16"
+    device_map: "auto"
+    trust_remote_code: true
+    load_in_4bit: false
+  qwen3_vl_8b_4bit:
+    model_id: "Qwen/Qwen3-VL-8B-Instruct"
+    dtype: "float16"
+    device_map: "auto"
+    trust_remote_code: true
+    load_in_4bit: true
+
+embedding_analysis:
+  contrast_multipliers:
+    above: 2.0
+    near: 1.0
+    below: 0.25
+  prompt: "Describe the image."
+  min_contrast_clip: 0.001
+  max_contrast_clip: 1.0
