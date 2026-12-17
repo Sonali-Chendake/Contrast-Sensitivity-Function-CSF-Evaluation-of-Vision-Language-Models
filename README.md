@@ -370,7 +370,7 @@ If you reference this repository or report, please cite:
 ```bibtex
 @misc{chendake2026csfvlm,
   title  = {Contrast Sensitivity Function (CSF) Evaluation of Vision-Language Models},
-  author = {Chendake, Sonali and T, Megha and S, Bibi Khuteja and R, Prerana},
+  author = {Sonali Chendake, R Prerana, Megha, Bibikhuteja},
   year   = {2026},
   note   = {Minor Project Report, Department of Electronics and Communication Engineering, KLE Technological University, Hubballi (KLE Tech--NVIDIA CIM)}
 }
